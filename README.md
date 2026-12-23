@@ -2,8 +2,8 @@
 
 <a href="https://datakolektiv.com/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/DK_Logo_400_dark.png">
-    <img src="DK_Logo_400.png" alt="DataKolektiv" width="370">
+    <source media="(prefers-color-scheme: dark)" srcset=".github/DK_Logo_Graph_dark.png">
+    <img src=".github/DK_Logo_Graph_light.png" alt="DataKolektiv" width="240">
   </picture>
 </a>
 
