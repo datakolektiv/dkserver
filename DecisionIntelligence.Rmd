@@ -13,7 +13,7 @@ title: "Decision Intelligence LAB"
 
 ![](comingsoon.svg) 
 
-![](DecisionIntelligenceLAB.png)
+![](DecisionIntelligenceLAB.webp)
 
 <br>
 <br>

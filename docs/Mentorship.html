@@ -1,0 +1,1060 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+
+
+
+<title>Mentorship Programme for Analysts</title>
+
+<script src="site_libs/header-attrs-2.29/header-attrs.js"></script>
+<script src="site_libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link href="site_libs/bootstrap-3.3.5/css/cosmo.min.css" rel="stylesheet" />
+<script src="site_libs/bootstrap-3.3.5/js/bootstrap.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/html5shiv.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/respond.min.js"></script>
+<style>h1 {font-size: 34px;}
+       h1.title {font-size: 38px;}
+       h2 {font-size: 30px;}
+       h3 {font-size: 24px;}
+       h4 {font-size: 18px;}
+       h5 {font-size: 16px;}
+       h6 {font-size: 12px;}
+       code {color: inherit; background-color: rgba(0, 0, 0, 0.04);}
+       pre:not([class]) { background-color: white }</style>
+<script src="site_libs/navigation-1.1/tabsets.js"></script>
+<link href="site_libs/highlightjs-9.12.0/textmate.css" rel="stylesheet" />
+<script src="site_libs/highlightjs-9.12.0/highlight.js"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-12CPF31065"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-12CPF31065');
+</script>
+<link rel="shortcut icon" href="DK_favicon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,300;0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Full Source Sans (incl. č ć š ž đ); the bundled cosmo copy lacks Latin Extended-A */
+body, h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6, .navbar, .btn, .tooltip, .popover {
+  font-family: "Source Sans 3", "Source Sans Pro", Calibri, Candara, Arial, sans-serif;
+}
+</style>
+
+<style type="text/css">
+  code{white-space: pre-wrap;}
+  span.smallcaps{font-variant: small-caps;}
+  span.underline{text-decoration: underline;}
+  div.column{display: inline-block; vertical-align: top; width: 50%;}
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+  ul.task-list{list-style: none;}
+    </style>
+
+<style type="text/css">code{white-space: pre;}</style>
+<script type="text/javascript">
+if (window.hljs) {
+  hljs.configure({languages: []});
+  hljs.initHighlightingOnLoad();
+  if (document.readyState && document.readyState === "complete") {
+    window.setTimeout(function() { hljs.initHighlighting(); }, 0);
+  }
+}
+</script>
+
+
+
+
+
+
+
+
+
+<style type = "text/css">
+.main-container {
+  max-width: 940px;
+  margin-left: auto;
+  margin-right: auto;
+}
+img {
+  max-width:100%;
+}
+.tabbed-pane {
+  padding-top: 12px;
+}
+.html-widget {
+  margin-bottom: 20px;
+}
+button.code-folding-btn:focus {
+  outline: none;
+}
+summary {
+  display: list-item;
+}
+details > summary > p:only-child {
+  display: inline;
+}
+pre code {
+  padding: 0;
+}
+</style>
+
+
+<style type="text/css">
+.dropdown-submenu {
+  position: relative;
+}
+.dropdown-submenu>.dropdown-menu {
+  top: 0;
+  left: 100%;
+  margin-top: -6px;
+  margin-left: -1px;
+  border-radius: 0 6px 6px 6px;
+}
+.dropdown-submenu:hover>.dropdown-menu {
+  display: block;
+}
+.dropdown-submenu>a:after {
+  display: block;
+  content: " ";
+  float: right;
+  width: 0;
+  height: 0;
+  border-color: transparent;
+  border-style: solid;
+  border-width: 5px 0 5px 5px;
+  border-left-color: #cccccc;
+  margin-top: 5px;
+  margin-right: -10px;
+}
+.dropdown-submenu:hover>a:after {
+  border-left-color: #adb5bd;
+}
+.dropdown-submenu.pull-left {
+  float: none;
+}
+.dropdown-submenu.pull-left>.dropdown-menu {
+  left: -100%;
+  margin-left: 10px;
+  border-radius: 6px 0 6px 6px;
+}
+</style>
+
+<script type="text/javascript">
+// manage active state of menu based on current page
+$(document).ready(function () {
+  // active menu anchor
+  href = window.location.pathname
+  href = href.substr(href.lastIndexOf('/') + 1)
+  if (href === "")
+    href = "index.html";
+  var menuAnchor = $('a[href="' + href + '"]');
+
+  // mark the anchor link active (and if it's in a dropdown, also mark that active)
+  var dropdown = menuAnchor.closest('li.dropdown');
+  if (window.bootstrap) { // Bootstrap 4+
+    menuAnchor.addClass('active');
+    dropdown.find('> .dropdown-toggle').addClass('active');
+  } else { // Bootstrap 3
+    menuAnchor.parent().addClass('active');
+    dropdown.addClass('active');
+  }
+
+  // Navbar adjustments
+  var navHeight = $(".navbar").first().height() + 15;
+  var style = document.createElement('style');
+  var pt = "padding-top: " + navHeight + "px; ";
+  var mt = "margin-top: -" + navHeight + "px; ";
+  var css = "";
+  // offset scroll position for anchor links (for fixed navbar)
+  for (var i = 1; i <= 6; i++) {
+    css += ".section h" + i + "{ " + pt + mt + "}\n";
+  }
+  style.innerHTML = "body {" + pt + "padding-bottom: 40px; }\n" + css;
+  document.head.appendChild(style);
+});
+</script>
+
+<!-- tabsets -->
+
+<style type="text/css">
+.tabset-dropdown > .nav-tabs {
+  display: inline-table;
+  max-height: 500px;
+  min-height: 44px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.tabset-dropdown > .nav-tabs > li.active:before, .tabset-dropdown > .nav-tabs.nav-tabs-open:before {
+  content: "\e259";
+  font-family: 'Glyphicons Halflings';
+  display: inline-block;
+  padding: 10px;
+  border-right: 1px solid #ddd;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li.active:before {
+  content: "\e258";
+  font-family: 'Glyphicons Halflings';
+  border: none;
+}
+
+.tabset-dropdown > .nav-tabs > li.active {
+  display: block;
+}
+
+.tabset-dropdown > .nav-tabs > li > a,
+.tabset-dropdown > .nav-tabs > li > a:focus,
+.tabset-dropdown > .nav-tabs > li > a:hover {
+  border: none;
+  display: inline-block;
+  border-radius: 4px;
+  background-color: transparent;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li {
+  display: block;
+  float: none;
+}
+
+.tabset-dropdown > .nav-tabs > li {
+  display: none;
+}
+</style>
+
+<!-- code folding -->
+
+
+
+
+</head>
+
+<body>
+
+
+<div class="container-fluid main-container">
+
+
+
+
+<div class="navbar navbar-default  navbar-fixed-top" role="navigation">
+  <div class="container">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-bs-toggle="collapse" data-target="#navbar" data-bs-target="#navbar">
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="index.html"><img id="logo" style="width: 30px;" src="DK_Logo_White_NoTitle_25.png" /></a>
+    </div>
+    <div id="navbar" class="navbar-collapse collapse">
+      <ul class="nav navbar-nav">
+        <li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    AI Transformation
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="AI_Marathon.html">AI Marathon</a>
+    </li>
+    <li>
+      <a href="AI_Sprint.html">AI Sprint</a>
+    </li>
+    <li>
+      <a href="AI_Hackathon.html">AI Hackathon</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    LABS
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="AIAnalystLAB.html">AI Analyst LAB</a>
+    </li>
+    <li>
+      <a href="DecisionIntelligence.html">Decision Intelligence LAB</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    Mentorship
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="Mentorship.html">English</a>
+    </li>
+    <li>
+      <a href="Mentorship_SR.html">Srpski</a>
+    </li>
+  </ul>
+</li>
+<li>
+  <a href="about.html">About</a>
+</li>
+<li>
+  <a href="contact.html">Contact</a>
+</li>
+      </ul>
+      <ul class="nav navbar-nav navbar-right">
+        
+      </ul>
+    </div><!--/.nav-collapse -->
+  </div><!--/.container -->
+</div><!--/.navbar -->
+
+<div id="header">
+
+
+
+<h1 class="title toc-ignore">Mentorship Programme for Analysts</h1>
+
+</div>
+
+
+<p><img src="DK_Logo_400.png" /></p>
+<div
+id="thirteen-weeks-from-spreadsheets-to-a-first-serious-job-in-data-analytics-with-ai-as-your-working-partner-and-a-senior-practitioner-reviewing-your-work."
+class="section level4">
+<h4>Thirteen weeks from spreadsheets to a first serious job in Data
+Analytics, with AI as your working partner and a senior practitioner
+reviewing your work.</h4>
+<p><a href="https://www.linkedin.com/in/gmilovanovic/"><img
+src="linkedin.png" /></a></p>
+<p><br></p>
+<p><a href="https://forms.gle/wTbotexPurqsJvG37"><img
+src="apply.svg" /></a></p>
+<style>
+.mp { --mp-red:#ff2a2a; --mp-orange:#ff4c24; --mp-amber:#df722b; --mp-cream:#f3eee2; --mp-sand:#dbd2ba; --mp-ink:#302f2e; --mp-yellow:#ffd43b; }
+.mp-section-head { font-size: clamp(2em, 4.6vw, 3.2em); font-weight: 700; line-height: 1.1; margin: 48px 0 24px 0; }
+.mp-section-head span { color: var(--mp-red); }
+.mp-lead { font-size: 1.25em; line-height: 1.6; max-width: 760px; }
+.mp-motivation { max-width: 760px; }
+.mp-motivation p { font-size: 1.08em; line-height: 1.7; }
+.mp-quote { border-left: 6px solid var(--mp-red); background: var(--mp-cream); padding: 1.1em 1.4em; margin: 1.8em 0; font-size: 1.15em; font-style: italic; color: var(--mp-ink); max-width: 760px; }
+.mp-banner { margin: 2.5em 0; }
+.mp-banner img { max-width: 100%; width: 560px; box-shadow: 0 10px 30px rgba(0,0,0,.18); }
+.mp-stats { display: flex; flex-wrap: wrap; gap: 14px; margin: 1.5em 0 2em 0; }
+.mp-stat { flex: 1 1 140px; background: var(--mp-ink); color: #fff; padding: 1em 1.1em; border-radius: 6px; }
+.mp-stat b { display: block; font-size: 2em; line-height: 1.1; color: var(--mp-yellow); }
+.mp-stat small { font-size: .85em; opacity: .9; }
+.mp-tools { border: 2px solid var(--mp-ink); border-radius: 8px; padding: 1.1em 1.3em; margin: 0 0 2em 0; background: #fffdf8; }
+.mp-tools-title { font-size: .8em; text-transform: uppercase; letter-spacing: .1em; font-weight: 700; color: var(--mp-red); margin-bottom: .6em; }
+.mp-tools-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: .6em; }
+.mp-tool { background: var(--mp-ink); color: #fff; font-weight: 700; padding: .35em .9em; border-radius: 4px; font-size: 1.05em; }
+.mp-pair { display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; }
+.mp-or { font-style: italic; color: #777; }
+.mp-sep { font-weight: 800; color: var(--mp-orange); font-size: 1.4em; margin: 0 6px; }
+.mp-tools p { margin: 0; }
+.mp-phases { display: flex; flex-wrap: wrap; gap: 10px; margin: 1em 0 2em 0; }
+.mp-phase { padding: .45em .9em; border-radius: 30px; font-weight: 600; font-size: .9em; color: #fff; }
+.mp-phase a, .mp-phase a:hover { color: inherit; text-decoration: underline; }
+.mp-phase.lab { background: var(--mp-red); }
+.mp-phase.career { background: var(--mp-orange); }
+.mp-phase.final { background: var(--mp-yellow); color: var(--mp-ink); }
+.mp-timeline { position: relative; margin: 1em 0 2em 0; padding-left: 0; }
+.mp-week { display: flex; gap: 18px; margin-bottom: 18px; }
+.mp-num { flex: 0 0 74px; height: 74px; border-radius: 50%; color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; font-weight: 700; line-height: 1; }
+.mp-num small { font-size: .65em; letter-spacing: .08em; text-transform: uppercase; font-weight: 600; opacity: .9; }
+.mp-num span { font-size: 1.9em; }
+.mp-week.lab .mp-num { background: var(--mp-red); }
+.mp-week.career .mp-num { background: var(--mp-orange); }
+.mp-week.final .mp-num { background: var(--mp-yellow); color: var(--mp-ink); }
+.mp-card { flex: 1; background: #fff; border: 1px solid #e6e1d4; border-top: 5px solid var(--mp-red); border-radius: 6px; padding: 1em 1.3em 1.1em 1.3em; box-shadow: 0 2px 8px rgba(0,0,0,.05); }
+.mp-week.career .mp-card { border-top-color: var(--mp-orange); }
+.mp-week.final .mp-card { border-top-color: var(--mp-yellow); }
+.mp-card h4 { margin: 0 0 .5em 0; font-weight: 700; font-size: 1.25em; }
+.mp-card p { margin: 0 0 .7em 0; line-height: 1.6; }
+.mp-slots { margin: 0 0 .7em 0; }
+.mp-slot { display: inline-block; background: var(--mp-cream); color: var(--mp-ink); border-radius: 4px; padding: .2em .6em; margin: 0 6px 6px 0; font-size: .85em; font-weight: 600; }
+.mp-methods { margin: .2em 0 .3em 0; }
+.mp-methods-label { font-size: .75em; text-transform: uppercase; letter-spacing: .08em; color: #888; font-weight: 700; margin-right: 6px; }
+.mp-tag { display: inline-block; border: 1px solid var(--mp-sand); border-radius: 20px; padding: .12em .6em; margin: 0 5px 6px 0; font-size: .82em; color: var(--mp-ink); background: #fffdf8; }
+.mp-extra { display: inline-block; background: var(--mp-ink); color: #fff; border-radius: 4px; padding: .22em .6em; margin: .3em 6px 0 0; font-size: .82em; }
+.mp-extra.ama { background: var(--mp-yellow); color: var(--mp-ink); font-weight: 600; }
+.mp-grid { display: flex; flex-wrap: wrap; gap: 18px; margin: 1em 0 2em 0; }
+.mp-box { flex: 1 1 300px; background: var(--mp-cream); border-radius: 6px; padding: 1.2em 1.4em; }
+.mp-box h4 { margin-top: 0; font-weight: 700; }
+.mp-box ul { padding-left: 1.2em; margin-bottom: 0; }
+.mp-box li { margin-bottom: .45em; line-height: 1.55; }
+.mp-price { background: linear-gradient(135deg, var(--mp-red), var(--mp-orange)); color: #fff; border-radius: 8px; padding: 1.6em 1.8em; margin: 1.5em 0 2em 0; }
+.mp-price h3 { margin-top: 0; font-weight: 700; color: #fff; }
+.mp-price .big { font-size: 2.8em; font-weight: 800; line-height: 1; }
+.mp-price p { font-size: 1.05em; line-height: 1.6; }
+.mp-offers { margin: 14px 0 18px 0; }
+.mp-offer { background: rgba(255,255,255,.16); border-left: 5px solid var(--mp-yellow); border-radius: 4px; padding: 10px 14px; margin-bottom: 8px; font-size: 1.05em; }
+.mp-offer > b:first-child { color: var(--mp-yellow); font-size: 1.2em; margin-right: 8px; }
+.mp-price a { color: var(--mp-yellow); font-weight: 700; }
+@media (max-width: 600px) { .mp-week { gap: 10px; } .mp-num { flex-basis: 54px; height: 54px; } .mp-num span { font-size: 1.4em; } }
+</style>
+<div class="mp">
+<h2 class="mp-section-head">
+Why <span>this programme</span>
+</h2>
+<div class="mp-motivation">
+<p class="mp-lead">
+Courses teach skills. They rarely tell you what an employer will see
+when they look at your work. <b>This programme does both.</b>
+</p>
+<p>
+Data Analytics is changing fast. AI now writes a good share of the code,
+which raises the bar rather than lowering it: what an employer pays for
+is <b>the judgement on top</b>. Which question to ask. Which method fits
+the data. What the uncertainty in the result means for the decision
+someone has to make. That judgement is built by working on real
+analytical problems with someone who has done the work, and by having
+that person look at what you produce and tell you, honestly, what it is
+worth.
+</p>
+</div>
+<h2 class="mp-section-head">
+The programme <span>at a glance</span>
+</h2>
+<div class="mp-stats">
+<div class="mp-stat">
+<b>13</b><small>weeks</small>
+</div>
+<div class="mp-stat">
+<b>12</b><small>participants at most</small>
+</div>
+<div class="mp-stat">
+<b>31 h</b><small>live group work</small>
+</div>
+<div class="mp-stat">
+<b>1.5 h</b><small>live 1:1 with your mentor</small>
+</div>
+<div class="mp-stat">
+<b>3</b><small>written reviews of your project</small>
+</div>
+</div>
+<div class="mp-tools">
+<div class="mp-tools-title">
+Your tools, your choice
+</div>
+<div class="mp-tools-row">
+<span class="mp-pair"><span class="mp-tool">Python</span><span
+class="mp-or">or</span><span class="mp-tool">R</span></span><span
+class="mp-sep">+</span><span class="mp-pair"><span
+class="mp-tool">Anthropic Claude</span><span
+class="mp-or">or</span><span class="mp-tool">OpenAI
+ChatGPT</span></span>
+</div>
+<p>
+You pick the language and the AI model. The methods, the reviews and the
+mentoring are the same either way.
+</p>
+</div>
+<p class="mp-lead">
+<b>The goal:</b> your first serious job as a Data Analyst or Data
+Scientist, with real skills, a reviewed portfolio project, and a clear
+job-search strategy.
+</p>
+<div class="mp-motivation">
+<p>
+For thirteen weeks you learn data analysis with AI as your working
+partner in the
+<a href="https://github.com/datakolektiv/AI_AnalystLAB">AI Analyst
+LAB</a>, <b>in Python or R, with Anthropic Claude or OpenAI ChatGPT:
+your choice</b>, build a portfolio project of your own, and get it
+<b>reviewed three times by a senior practitioner</b>. The final weeks
+are about the job itself: your portfolio, your CV and LinkedIn profile,
+interviews, and a job-search strategy that fits the role you want.
+</p>
+<p>
+And one question that courses never ask: <b>do you know the people who
+do this work?</b> Most first jobs in data don’t come from job boards;
+they come from someone who already knows you. As a mentee you become
+part of <b>the community life around DataKolektiv and
+<a href="https://masinerija.org/">MACHINERY</a></b>: meetups, talks, and
+conversations with analysts, data scientists and team leads, many of
+whom stood where you stand only a few years ago.
+</p>
+<p>
+Your mentor is <a href="about.html">Dr Goran S. Milovanović</a>, a
+computational cognitive psychologist who has spent <b>more than 25
+years</b> where human decisions meet data and machines. Founder and
+director of DataKolektiv (since 2017), founder of
+<a href="https://masinerija.org/">MACHINERY</a>, the leading association
+of Data, Analytics, ML and AI experts in Serbia, Chief AI Officer at
+smartocto (2022–2026), Data Scientist for Wikidata (2017–2022), one of
+the largest and most complex data systems on Earth, and for several
+years a Springboard mentor to nearly 100 Data Science students around
+the world, all the way to their first jobs. <b>What he teaches is what
+he does for clients every week.</b> More of his talks, keynotes and
+interviews are on the <a href="media.html">Media</a> page.
+</p>
+</div>
+<div class="mp-quote">
+<b>Only basic knowledge of programming is needed.</b> Beyond that, you
+need a quantitative mind, curiosity, and a serious intention to work in
+data.
+</div>
+</div>
+<div class="mp-banner">
+<p><img src="Mentorship_EN.webp" alt="DataKolektiv Analyst Mentorship Programme 2027"></p>
+</div>
+<div class="mp">
+<h2 class="mp-section-head">
+Week <span>by week</span>
+</h2>
+<div class="mp-phases">
+<div class="mp-phase lab">
+Weeks 1–8 · <a href="https://github.com/datakolektiv/AI_AnalystLAB">AI
+Analyst LAB</a>
+</div>
+<div class="mp-phase career">
+Weeks 9–12 · Career mentoring
+</div>
+<div class="mp-phase final">
+Week 13 · Final review
+</div>
+</div>
+<p>
+Every LAB week has two live sessions: a <b>Monday session,
+18:30–20:00</b>, where the new material is taught, and a <b>Friday
+review, 18:30–19:30</b>, where we go through the week’s work, the theory
+behind it, and your questions. You work in <b>Python or R</b> and
+connect to <b>Anthropic Claude or OpenAI ChatGPT</b> through their APIs
+to solve real analytical tasks: data preparation, exploration, analysis,
+and reporting. Course materials are published weekly on
+<a href="https://github.com/datakolektiv/AI_AnalystLAB">GitHub</a>.
+</p>
+<div class="mp-timeline">
+<div class="mp-week lab">
+<div class="mp-num">
+<small>Week</small><span>1</span>
+</div>
+<div class="mp-card">
+<h4>
+Demand analysis and the logic of uncertainty
+</h4>
+<div class="mp-slots">
+<span class="mp-slot">Mon 18:30–20:00 · LAB session</span><span
+class="mp-slot">Fri 18:30–19:30 · Review</span>
+</div>
+<p>
+We describe a demand dataset and learn why every number we report comes
+with uncertainty. Your first call to an AI model (Claude or ChatGPT)
+from a notebook.
+</p>
+<div class="mp-methods">
+<span class="mp-methods-label">Methods</span><span
+class="mp-tag">Descriptive statistics</span><span
+class="mp-tag">z-scores</span><span class="mp-tag">Normal, Binomial and
+Poisson distributions</span><span class="mp-tag">Sample
+vs. population</span><span class="mp-tag">Central Limit
+Theorem</span><span class="mp-tag">Standard deviation vs. standard
+error</span>
+</div>
+<p><span class="mp-extra">1:1 kickoff (30 min): your goal, target role
+and personal plan</span></p>
+</div>
+</div>
+<div class="mp-week lab">
+<div class="mp-num">
+<small>Week</small><span>2</span>
+</div>
+<div class="mp-card">
+<h4>
+Risk assessment
+</h4>
+<div class="mp-slots">
+<span class="mp-slot">Mon 18:30–20:00 · LAB session</span><span
+class="mp-slot">Fri 18:30–19:30 · Review</span>
+</div>
+<p>
+How likely is an adverse outcome, and under which conditions? We build
+probability from its foundations and use it to quantify risk from event
+data.
+</p>
+<div class="mp-methods">
+<span class="mp-methods-label">Methods</span><span
+class="mp-tag">Kolmogorov axioms</span><span class="mp-tag">Joint,
+marginal and conditional probability</span><span class="mp-tag">Expected
+value</span><span class="mp-tag">Bootstrap confidence intervals</span>
+</div>
+</div>
+</div>
+<div class="mp-week lab">
+<div class="mp-num">
+<small>Week</small><span>3</span>
+</div>
+<div class="mp-card">
+<h4>
+Experimentation and A/B testing
+</h4>
+<div class="mp-slots">
+<span class="mp-slot">Mon 18:30–20:00 · LAB session</span><span
+class="mp-slot">Fri 18:30–19:30 · Review</span>
+</div>
+<p>
+Did the change actually work? We analyse controlled experiments, learn
+how to read a test result honestly, and how not to fool ourselves with
+many comparisons.
+</p>
+<div class="mp-methods">
+<span class="mp-methods-label">Methods</span><span
+class="mp-tag">Hypothesis testing</span><span class="mp-tag">Chi-square
+test</span><span class="mp-tag">Welch t-test</span><span
+class="mp-tag">Confidence intervals</span><span
+class="mp-tag">p-hacking, FDR and Bonferroni</span><span
+class="mp-tag">Statistical power</span><span class="mp-tag">Practical
+vs. statistical significance</span>
+</div>
+</div>
+</div>
+<div class="mp-week lab">
+<div class="mp-num">
+<small>Week</small><span>4</span>
+</div>
+<div class="mp-card">
+<h4>
+Drivers analysis and quality prediction
+</h4>
+<div class="mp-slots">
+<span class="mp-slot">Mon 18:30–20:00 · LAB session</span><span
+class="mp-slot">Fri 18:30–19:30 · Review</span>
+</div>
+<p>
+Which factors drive an outcome, and by how much? We move from
+correlation to regression models that predict quality and explain what
+matters.
+</p>
+<div class="mp-methods">
+<span class="mp-methods-label">Methods</span><span
+class="mp-tag">Covariance and correlation</span><span
+class="mp-tag">Simple and multiple linear regression</span><span
+class="mp-tag">Residuals</span><span class="mp-tag">R²</span><span
+class="mp-tag">Partial and part correlation</span><span
+class="mp-tag">Dummy coding</span>
+</div>
+<p><span class="mp-extra">Portfolio project choice, agreed in writing
+with your mentor</span><span class="mp-extra ama">AMA #1 with
+practitioners from our community</span></p>
+</div>
+</div>
+<div class="mp-week lab">
+<div class="mp-num">
+<small>Week</small><span>5</span>
+</div>
+<div class="mp-card">
+<h4>
+Churn and propensity prediction
+</h4>
+<div class="mp-slots">
+<span class="mp-slot">Mon 18:30–20:00 · LAB session</span><span
+class="mp-slot">Fri 18:30–19:30 · Review</span>
+</div>
+<p>
+Who is likely to leave, buy, or respond? We build binary classifiers,
+evaluate them properly, and choose a decision threshold that respects a
+real budget.
+</p>
+<div class="mp-methods">
+<span class="mp-methods-label">Methods</span><span
+class="mp-tag">Logistic regression (log-odds, MLE, odds ratios,
+deviance)</span><span class="mp-tag">Confusion matrix</span><span
+class="mp-tag">Precision, recall, F1</span><span class="mp-tag">ROC and
+AUC</span><span class="mp-tag">Thresholds under a budget</span>
+</div>
+</div>
+</div>
+<div class="mp-week lab">
+<div class="mp-num">
+<small>Week</small><span>6</span>
+</div>
+<div class="mp-card">
+<h4>
+Customer segmentation
+</h4>
+<div class="mp-slots">
+<span class="mp-slot">Mon 18:30–20:00 · LAB session</span><span
+class="mp-slot">Fri 18:30–19:30 · Review</span>
+</div>
+<p>
+No labels, only structure. We find groups of similar customers, decide
+how many there really are, and describe them in terms a business can act
+on.
+</p>
+<div class="mp-methods">
+<span class="mp-methods-label">Methods</span><span
+class="mp-tag">Supervised vs. unsupervised learning</span><span
+class="mp-tag">Feature scaling</span><span class="mp-tag">k-means
+clustering</span><span class="mp-tag">WCSS, elbow and
+silhouette</span><span class="mp-tag">Cluster profiling</span>
+</div>
+</div>
+</div>
+<div class="mp-week lab">
+<div class="mp-num">
+<small>Week</small><span>7</span>
+</div>
+<div class="mp-card">
+<h4>
+Volume and demand forecasting
+</h4>
+<div class="mp-slots">
+<span class="mp-slot">Mon 18:30–20:00 · LAB session</span><span
+class="mp-slot">Fri 18:30–19:30 · Review</span>
+</div>
+<p>
+Counts are not ordinary numbers. We model event volumes with the right
+family of models, and check when the simple model is not enough.
+</p>
+<div class="mp-methods">
+<span class="mp-methods-label">Methods</span><span
+class="mp-tag">Poisson regression with log link</span><span
+class="mp-tag">Rate ratios</span><span
+class="mp-tag">Exposure</span><span
+class="mp-tag">Overdispersion</span><span class="mp-tag">Negative
+Binomial regression</span><span class="mp-tag">Likelihood-ratio
+test</span>
+</div>
+</div>
+</div>
+<div class="mp-week lab">
+<div class="mp-num">
+<small>Week</small><span>8</span>
+</div>
+<div class="mp-card">
+<h4>
+Interpretable prediction and decision rules
+</h4>
+<div class="mp-slots">
+<span class="mp-slot">Mon 18:30–20:00 · LAB session</span><span
+class="mp-slot">Fri 18:30–19:30 · Review</span>
+</div>
+<p>
+Models that people can read. We grow and prune decision trees, then
+bring the whole LAB together in a capstone analytical report written
+with AI assistance.
+</p>
+<div class="mp-methods">
+<span class="mp-methods-label">Methods</span><span
+class="mp-tag">Entropy and information gain</span><span
+class="mp-tag">Classification and regression trees</span><span
+class="mp-tag">Pruning and max_depth</span><span
+class="mp-tag">AI-assisted analytical reporting</span>
+</div>
+<p><span class="mp-extra">First written review of your
+project</span><span class="mp-extra ama">AMA #2 with practitioners from
+our community</span></p>
+</div>
+</div>
+<div class="mp-week career">
+<div class="mp-num">
+<small>Week</small><span>9</span>
+</div>
+<div class="mp-card">
+<h4>
+Your portfolio
+</h4>
+<div class="mp-slots">
+<span class="mp-slot">Group mentoring · 2 h</span>
+</div>
+<p>
+What a hiring manager looks for in a data portfolio, how to present an
+analysis so that the reasoning shows, and how to make your project stand
+out.
+</p>
+</div>
+</div>
+<div class="mp-week career">
+<div class="mp-num">
+<small>Week</small><span>10</span>
+</div>
+<div class="mp-card">
+<h4>
+CV and LinkedIn
+</h4>
+<div class="mp-slots">
+<span class="mp-slot">Group mentoring · 2 h</span>
+</div>
+<p>
+Reworking your CV and LinkedIn profile for Data roles: what to show,
+what to cut, and how to describe skills that are new to you.
+</p>
+<p><span class="mp-extra">1:1 midpoint check-in (30 min)</span></p>
+</div>
+</div>
+<div class="mp-week career">
+<div class="mp-num">
+<small>Week</small><span>11</span>
+</div>
+<div class="mp-card">
+<h4>
+Interview preparation
+</h4>
+<div class="mp-slots">
+<span class="mp-slot">Group mentoring · 2 h</span>
+</div>
+<p>
+Technical and case interviews for analyst roles, with practice:
+explaining a method, defending a result, and talking about your own
+project.
+</p>
+<p><span class="mp-extra">Second written review of your
+project</span></p>
+</div>
+</div>
+<div class="mp-week career">
+<div class="mp-num">
+<small>Week</small><span>12</span>
+</div>
+<div class="mp-card">
+<h4>
+Job-search strategy
+</h4>
+<div class="mp-slots">
+<span class="mp-slot">Group mentoring · 2 h</span>
+</div>
+<p>
+Where the jobs are, how to approach them, and how to build a search that
+fits the role you want rather than applying everywhere.
+</p>
+<p><span class="mp-extra ama">AMA #3 with practitioners from our
+community</span></p>
+</div>
+</div>
+<div class="mp-week final">
+<div class="mp-num">
+<small>Week</small><span>13</span>
+</div>
+<div class="mp-card">
+<h4>
+Final review
+</h4>
+<div class="mp-slots">
+<span class="mp-slot">1:1 · 30 min</span>
+</div>
+<p>
+A final written review of your portfolio project, and a closing 1:1
+session with your mentor about where you stand and what comes next.
+</p>
+</div>
+</div>
+</div>
+<p>
+Throughout all thirteen weeks your cohort has a private Slack channel,
+and every group session is recorded and available to you for the whole
+programme.
+</p>
+<h2 class="mp-section-head">
+What you <span>walk away with</span>
+</h2>
+<div class="mp-grid">
+<div class="mp-box">
+<h4>
+Skills and work
+</h4>
+<ul>
+<li>
+Working skills in Python or R and in AI-assisted data analysis
+</li>
+<li>
+A command of the core statistical and machine learning methods an
+analyst uses every day
+</li>
+<li>
+A finished portfolio project, reviewed three times by a senior
+practitioner, built in your choice of tools: Python or R, Anthropic
+Claude or OpenAI ChatGPT
+</li>
+</ul>
+</div>
+<div class="mp-box">
+<h4>
+Career
+</h4>
+<ul>
+<li>
+A CV and LinkedIn profile reworked for Data roles
+</li>
+<li>
+Interview practice
+</li>
+<li>
+A clear job-search strategy
+</li>
+<li>
+A place in the community around DataKolektiv and MACHINERY
+</li>
+</ul>
+</div>
+</div>
+<h2 class="mp-section-head">
+Who it is <span>for</span>
+</h2>
+<div class="mp-grid">
+<div class="mp-box">
+<h4>
+Who joins
+</h4>
+<ul>
+<li>
+People starting a career in data, and people changing careers into it
+</li>
+<li>
+Graduates, analysts in spreadsheet-based roles, and people from other
+fields with a taste for quantitative work
+</li>
+<li>
+Only basic knowledge of programming is needed
+</li>
+</ul>
+</div>
+<div class="mp-box">
+<h4>
+How to join
+</h4>
+<ul>
+<li>
+Fill in a short
+<a href="https://forms.gle/wTbotexPurqsJvG37">application
+questionnaire</a> about your experience, goals and the role you want
+</li>
+<li>
+Take a short technical entry test
+</li>
+<li>
+Goran accepts you, declines, or recommends a path that fits you better
+</li>
+</ul>
+</div>
+</div>
+<div class="mp-price">
+<h3>
+Price
+</h3>
+<p>
+<span class="big">1,800 €</span> per participant, or three instalments
+of 600 €
+</p>
+<div class="mp-offers">
+<div class="mp-offer">
+<b>−25%</b> <a href="https://forms.gle/wTbotexPurqsJvG37">Apply</a>
+before 31 December 2026: <b>1,350 €</b>, or three instalments of 450 €
+</div>
+<div class="mp-offer">
+<b>−33%</b> Students who
+<a href="https://forms.gle/wTbotexPurqsJvG37">apply</a> before 31
+December 2026: <b>1,200 €</b>, or three instalments of 400 €
+</div>
+</div>
+<p>
+For that you get the whole
+<a href="https://github.com/datakolektiv/AI_AnalystLAB">AI Analyst
+LAB</a> and three months of personal support from someone with 25 years
+in the field, who checks your real work and tells you what an employer
+will see.
+</p>
+<p>
+<a href="https://forms.gle/wTbotexPurqsJvG37">Apply now →</a>
+</p>
+</div>
+<div class="mp-box">
+<h4>
+Terms
+</h4>
+<ul>
+<li>
+<b>Recordings.</b> All group sessions are recorded and available to
+participants throughout the programme.
+</li>
+<li>
+<b>Community.</b> A private Slack channel for each cohort, plus AMA
+sessions with practitioners from the DataKolektiv and MACHINERY
+community.
+</li>
+<li>
+<b>Additional 1:1 hours.</b> Available on request at 60 € per hour.
+</li>
+<li>
+<b>Payment.</b> In full, or in three monthly instalments.
+</li>
+</ul>
+</div>
+</div>
+<p><br></p>
+<p><a href="https://forms.gle/wTbotexPurqsJvG37"><img
+src="apply.svg" /></a></p>
+<p><br> <br></p>
+</div>
+
+<hr>
+<p style="text-align:center;">
+  <img src="DK_Logo_White_150.png">
+</p>
+<p style="font-size:13px;text-align:center;">
+  <a href = "mailto: hello@datakolektiv.com">hello@datakolektiv.com</a><br><br><a href="https://www.linkedin.com/in/gmilovanovic/"><img src="linkedin.png"></a>
+</p>
+<p style="font-size:11px;text-align:center;"><b><a href="https://datakolektiv.com/impressum.html"Impressum>Impressum</a></b><br>
+<b>Goran Milovanovic PR Data Kolektiv</b>, Breza 4/7, ČUKARICA-BEOGRAD<br>11000 Beograd, Republika Srbija, ID(APR):64498339, TIN:109890695
+</p>
+
+
+
+</div>
+
+<script>
+
+// add bootstrap table styles to pandoc tables
+function bootstrapStylePandocTables() {
+  $('tr.odd').parent('tbody').parent('table').addClass('table table-condensed');
+}
+$(document).ready(function () {
+  bootstrapStylePandocTables();
+});
+
+
+</script>
+
+<!-- tabsets -->
+
+<script>
+$(document).ready(function () {
+  window.buildTabsets("TOC");
+});
+
+$(document).ready(function () {
+  $('.tabset-dropdown > .nav-tabs > li').click(function () {
+    $(this).parent().toggleClass('nav-tabs-open');
+  });
+});
+</script>
+
+<!-- code folding -->
+
+
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    script.src  = "https://mathjax.rstudio.com/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML";
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script>
+
+</body>
+</html>

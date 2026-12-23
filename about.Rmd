@@ -26,13 +26,20 @@ More than thirty years at the intersection of computer science, mathematical sta
 
 **Academic and publishing.** Co-editor and co-author of five books on Internet user behavior, Information Society, and Internet Governance. Published in leading journals in Cognitive Psychology, numerous conference proceedings. Experienced keynote speaker. Hundreds of professionals educated in methodology, statistics, psychology, Data Science, and AI. My full [academic track](https://scholar.google.com/citations?user=YG1sO_EAAAAJ&hl=en) is available online.
 
-## The AI LABS
+## What we do
 
-DataKolektiv now operates through three focused programs:
+DataKolektiv operates through three consulting services and two educational programmes.
+
+### AI Transformation Consulting
+
+- [**AI Marathon**](AI_Marathon.html) — The full transformation programme, running from months to a year across six tiers, from discovery through to governance and cultural change.
+- [**AI Sprint**](AI_Sprint.html) — Four focused sessions producing a discovery report and a strategic implementation roadmap.
+- [**AI Hackathon**](AI_Hackathon.html) — One intensive day applying AI to a specific business challenge of yours.
+
+### LABS (education)
 
 - [**AI Analyst LAB**](AIAnalystLAB.html) — Data analysis with AI and vibe coding in Python. Low entry barrier, built for professionals who need analytical capability without a CS degree.
 - [**Decision Intelligence LAB**](DecisionIntelligence.html) — Where cognitive science meets machine learning. Systems that support real human decision making, not just prediction.
-- [**AI Transformation LAB**](AITransformation.html) — End-to-end organizational AI transformation. Strategy, architecture, implementation.
 
 ---
 

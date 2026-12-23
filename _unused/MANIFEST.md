@@ -143,3 +143,11 @@ container out of `docs/`. Superseded by the GitHub Pages deploy.
   production `.gitignore` excludes `docs/`, so it is never committed or served.
   It does get copied into `_site/` on every build. Left in place pending a decision.
 
+
+## Retired after initial cleanup
+
+- `AITransformation.Rmd` → `AITransformation.html` — the AI Transformation LAB page,
+  retired when the `AI Transformation` navbar dropdown was introduced for consulting
+  services. Menu entry and both inbound links (`index.Rmd`, `about.Rmd`) removed.
+- `AI_TransformationLAB.png` — its banner. Byte-identical to `AI_Marathon.png`,
+  which remains in the project.

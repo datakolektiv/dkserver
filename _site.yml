@@ -1,14 +1,29 @@
 name: "DATA KOLEKTIV SERVER"
-exclude: ["renv.lock"]
+output_dir: "docs"
+exclude: ["renv.lock", "README.md", "DK_server.Rproj"]
 navbar:
   title: "<img id=\"logo\" style=\"width: 30px;\" src=\"DK_Logo_White_NoTitle_25.png\" />"
   left:
-    - text: "AI Analyst LAB"
-      href: AIAnalystLAB.html
-    - text: "Decision Intelligence LAB"
-      href: DecisionIntelligence.html
-    - text: "AI Transformation LAB"
-      href: AITransformation.html
+    - text: "AI Transformation"
+      menu:
+        - text: "AI Marathon"
+          href: AI_Marathon.html
+        - text: "AI Sprint"
+          href: AI_Sprint.html
+        - text: "AI Hackathon"
+          href: AI_Hackathon.html
+    - text: "LABS"
+      menu:
+        - text: "AI Analyst LAB"
+          href: AIAnalystLAB.html
+        - text: "Decision Intelligence LAB"
+          href: DecisionIntelligence.html
+    - text: "Mentorship"
+      menu:
+        - text: "English"
+          href: Mentorship.html
+        - text: "Srpski"
+          href: Mentorship_SR.html
     - text: "About"
       href: about.html
     - text: "Contact"

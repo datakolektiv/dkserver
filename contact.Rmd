@@ -2,6 +2,8 @@
 title: "Contact"
 ---
 
+<p class="contact-intro"><i>If you would like to enroll your team or organization in one of our AI Transformation programs (AI Marathon, AI Sprint, or AI Hackathon), please briefly describe your specific needs and the size of your team/organization.</i></p>
+
 Connect with [Goran S. Milovanovic](https://www.linkedin.com/in/gmilovanovic/) on LinkedIn:
 
 [![](linkedin.png)](https://www.linkedin.com/in/gmilovanovic/)
@@ -9,8 +11,11 @@ Connect with [Goran S. Milovanovic](https://www.linkedin.com/in/gmilovanovic/) o
 or send a message directly to our inbox:
 
 <style>
+.contact-intro,
 .contact-form {
   max-width: 560px;
+}
+.contact-form {
   margin: 2rem 0;
   font-family: inherit;
 }
