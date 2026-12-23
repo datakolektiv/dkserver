@@ -151,3 +151,10 @@ container out of `docs/`. Superseded by the GitHub Pages deploy.
   services. Menu entry and both inbound links (`index.Rmd`, `about.Rmd`) removed.
 - `AI_TransformationLAB.png` — its banner. Byte-identical to `AI_Marathon.png`,
   which remains in the project.
+
+## Added when the two folders were merged into one repo (2026-12-23)
+
+- `AI_AnalystLAB_v1.png`, `DecisionIntelligenceLAB_v1.png`: earlier versions of the banners.
+- `AITransformationLAB.png`, `dk_transparent_120_80.svg`, `dk_transparent_120_80.pdf`:
+  recovered from git history.
+- `_deploy.sh`: the old copy-to-production script. Obsolete, do not run.
